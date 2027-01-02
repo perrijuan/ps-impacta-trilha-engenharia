@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-30T13:59:28+00:00",
+  "gerado_em": "2027-01-02T13:02:01+00:00",
   "commit_codigo": "a09f02c",
   "arquivos": {
     "cobertura.parquet": {
@@ -18,20 +18,20 @@
       "linhas": 2369
     },
     "conciliacao/ano.csv": {
-      "bytes": 1184,
-      "sha256": "3aa11e56dfbcb95b2a9ce188cee4fc756e1db5f6c3ff35c1377afc5505c2dd56"
+      "bytes": 1252,
+      "sha256": "95faf3d4f85398884c383e306d25749b57425a4df64bfb8b2ff662823169d696"
     },
     "conciliacao/exposicao.csv": {
-      "bytes": 1315,
-      "sha256": "4e2b9457e3dcafe3d62c567b4d2c9170329883ed91826f3a35e6546c9ae549bf"
+      "bytes": 1314,
+      "sha256": "d600236410719ac5227ad48f0f218d99e233a10a19aa5cc3473ebe79b105cd53"
     },
     "conciliacao/fonte.csv": {
-      "bytes": 3461,
-      "sha256": "38e0cb46a8e3492a50739551719e20a48faaaeb267b63c546df0c5d6ef3ea2fa"
+      "bytes": 3508,
+      "sha256": "096090934e238031d01ce971672948c8be5974c8b6f53312f849feca15e1efb7"
     },
     "conciliacao/uf_ano.csv": {
-      "bytes": 11131,
-      "sha256": "9f839499b3eed52f16bad97efe9ed29bf1773122835d15a192d8ee45f43fd4f2"
+      "bytes": 11361,
+      "sha256": "f9c5ce5db9d9cecd8142d5ab2f3558c5621475789915a59e6deca4569507d5c9"
     },
     "definicao.parquet": {
       "bytes": 1161,
@@ -54,33 +54,33 @@
       "linhas": 5
     },
     "dim_municipio.parquet": {
-      "bytes": 8656,
-      "sha256": "63cbd3744589d783c6705a42cb10e91898a8888f1b6f0085cbaff8e670826219",
+      "bytes": 8652,
+      "sha256": "000af74cd9eb1a858e438698037167bd1453b5eb387fcf840996fed65cdd57a2",
       "linhas": 773
     },
     "fato_cobertura.parquet": {
-      "bytes": 13652,
-      "sha256": "44e8c648a9180be267a31b51112b261dd917f82aa05de52ba5123449f6aa789c",
+      "bytes": 13731,
+      "sha256": "e995f7a57a7f54b4ace0cf86dd2983b31dc1eeee1b145b4e50584a5bcf8c367e",
       "linhas": 306
     },
     "fato_comparacao_cpi.parquet": {
       "bytes": 1399,
-      "sha256": "08ef0b45c4041114a864e4a16e0b532737d928682c6c5a9c37ce067c7ab0724b",
+      "sha256": "af7771a99419621eced297fdd688118247e009900114223cb595890db402c196",
       "linhas": 5
     },
     "fato_municipio_ano.parquet": {
-      "bytes": 197638,
-      "sha256": "beae1e9ff902c6867ac6816b85f78b9a395174dbc5c9ac0fb8be60b1706ffdba",
+      "bytes": 197587,
+      "sha256": "743dbda1db3b0ffe76c73dfd7e5cb1b298d073da6a8f0fde121bf2dfb05cfbaf",
       "linhas": 34012
     },
     "fato_recortes.parquet": {
-      "bytes": 21063,
-      "sha256": "03b2d6902e75bcf54a6ab0618f64f7263ee625c14a17c3108cb3ad22baa106e2",
+      "bytes": 20968,
+      "sha256": "60739eb63b4aa3d0fae153afd43329c1de4b03329fe23b7d70ea67ca5d55600a",
       "linhas": 524
     },
     "fato_sensibilidade.parquet": {
-      "bytes": 1735,
-      "sha256": "46bc552e37ca3c8e73748c5315aceb54db410064e4747b3d38faf674967acde9",
+      "bytes": 1742,
+      "sha256": "5318063811e41473108e4b1c6ea0211fe8c803a9084c26cf4d3b91bc1c82e52c",
       "linhas": 26
     },
     "mapa_municipio.parquet": {
